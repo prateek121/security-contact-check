@@ -1,0 +1,3 @@
+# Example for the offline checker. Replace the address before deployment.
+Contact: mailto:security@example.org
+Expires: 2027-01-01T00:00:00Z
