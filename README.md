@@ -1,5 +1,23 @@
 # Security Contact Check
 
+Check vulnerability disclosure contact details before deploying a security.txt file. The sample passes on the chosen date.
+
+## Use in CI or automation
+
+From the repository root, run the bundled example:
+
+```sh
+python3 check_contact.py example.security.txt --as-of 2026-01-01 --json
+```
+
+Expected result:
+
+```text
+{"valid": true, "findings": []}
+```
+
+## Usage details
+
 Check a local `security.txt` before publishing it. An expired file or missing contact can leave someone who discovers a vulnerability without clear reporting instructions. This command lets maintainers catch those problems during review or in a scheduled CI job.
 
 The checker runs offline with Python 3.9 or newer and its standard library.
